@@ -15,7 +15,7 @@ from plotly.subplots import make_subplots
 from scipy import stats
 
 # ----------------------------------------------------------------------------- config
-DATA_DIR = Path(__file__).resolve().parent / "data"
+DATA_DIR = Path(__file__).resolve().parent
 LAUNCH = pd.Timestamp("2026-09-28")
 LAUNCH_WEEK = "2026-09-28"
 GROUPS = ["control", "free_delivery"]
