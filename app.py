@@ -379,10 +379,11 @@ CSS = """
 <style>
 .block-container {padding-top: 1.6rem; padding-bottom: 2rem;}
 .kpi-card {background: #ffffff; border: 1px solid #E3E8F0; border-top: 4px solid #0E8A8A;
-  border-radius: 12px; padding: 14px 16px 12px 16px; box-shadow: 0 1px 3px rgba(31,42,68,.06); min-height: 128px;}
-.kpi-label {font-size: 0.80rem; color: #5B667A; font-weight: 600; text-transform: uppercase; letter-spacing: .03em;}
-.kpi-value {font-size: 1.75rem; font-weight: 700; color: #1F2A44; line-height: 1.25; margin-top: 4px;}
-.kpi-caption {font-size: 0.78rem; color: #6B7689; margin-top: 4px;}
+  border-radius: 12px; padding: 12px 10px; box-shadow: 0 1px 3px rgba(31,42,68,.06);
+  height: 148px; display: flex; flex-direction: column; justify-content: space-between;}
+.kpi-label {font-size: 0.68rem; color: #5B667A; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; white-space: nowrap;}
+.kpi-value {font-size: 1.45rem; font-weight: 700; color: #1F2A44; line-height: 1.2; white-space: nowrap;}
+.kpi-caption {font-size: 0.72rem; color: #6B7689; line-height: 1.3;}
 .hero {background: linear-gradient(90deg, #1F2A44 0%, #2E4374 100%); color: white; padding: 18px 22px;
   border-radius: 14px; margin-bottom: 14px;}
 .hero h1 {color: white; font-size: 1.7rem; margin: 0;}
