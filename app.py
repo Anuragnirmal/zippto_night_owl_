@@ -564,7 +564,7 @@ QUESTIONS = [
 
 def tab_questions(f):
     st.markdown("### All 12 assignment questions")
-    st.caption("Answers are the verified since-launch results (not affected by the sidebar filters). st.caption("Answers are the verified since-launch results (not affected by the sidebar filters).")")
+    st.caption("Answers are the verified since-launch results (not affected by the sidebar filters).")
     q = pd.DataFrame(QUESTIONS, columns=["#", "Question", "Answer"])
     st.dataframe(q, hide_index=True, width="stretch", height=460)
 
