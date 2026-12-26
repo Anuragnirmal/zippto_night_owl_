@@ -556,15 +556,15 @@ QUESTIONS = [
     ("7", "Which city has the most negative night margin per order?", "Hyderabad (-₹52.14), then Gurugram (-₹50.65), Mumbai (-₹9.41), Bengaluru (-₹1.77)"),
     ("8", "Night repeat rate since launch", "85.72%"),
     ("9", "Refund rate (refunded GMV / GMV) since launch: Night vs Day", "Night 2.72% · Day 1.81%"),
-    ("10", "Duplicate order rows removed from the raw orders file", "Pending raw orders.csv check"),
-    ("11", "Raw rows with UTC timestamps", "Pending raw orders.csv check"),
+    ("10", "Duplicate order rows removed from the raw orders file", "3,702 (3,562 excluding 123 refund and 17 test rows)"),
+    ("11", "Raw rows with UTC timestamps", "102,224"),
     ("12", "Experiment: night orders per assigned user and lift", "Free delivery 0.75 · Control 0.65 · Lift +14.9%"),
 ]
 
 
 def tab_questions(f):
     st.markdown("### All 12 assignment questions")
-    st.caption("Answers are the verified since-launch results (not affected by the sidebar filters). Q10 and Q11 need the raw orders file.")
+    st.caption("Answers are the verified since-launch results (not affected by the sidebar filters). st.caption("Answers are the verified since-launch results (not affected by the sidebar filters).")")
     q = pd.DataFrame(QUESTIONS, columns=["#", "Question", "Answer"])
     st.dataframe(q, hide_index=True, width="stretch", height=460)
 
